@@ -1,0 +1,16 @@
+# Optional example for a website you control; not effective as a GitHub repo setting.
+# Crawler preferences are voluntary and are not an access control.
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
