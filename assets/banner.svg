@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">WTFPL + NO CLAUDE</title><desc id="d">Do whatever the f*ck you want. Except Claude.</desc>
+<rect width="1200" height="440" rx="24" fill="#101113"/>
+<rect x="40" y="40" width="1120" height="360" rx="14" fill="none" stroke="#33363c" stroke-width="2"/>
+<circle cx="75" cy="76" r="6" fill="#ef4444"/><circle cx="95" cy="76" r="6" fill="#71717a"/><circle cx="115" cy="76" r="6" fill="#71717a"/>
+<text x="140" y="83" fill="#a1a1aa" font-family="monospace" font-size="20">LICENSE / EXPERIMENTAL</text>
+<path d="M70 108H1130" stroke="#33363c" stroke-width="2"/>
+<text x="75" y="190" fill="#fafafa" font-family="monospace" font-weight="700" font-size="64">WTFPL + <tspan fill="#f87171">NO CLAUDE</tspan></text>
+<text x="77" y="258" fill="#e4e4e7" font-family="monospace" font-size="34">Do whatever the f*ck you want.</text>
+<text x="77" y="304" fill="#f87171" font-family="monospace" font-weight="700" font-size="34">Except Claude.</text>
+<text x="77" y="365" fill="#a1a1aa" font-family="monospace" font-size="18">WTFPLNC-1.0  //  ONE RULE. ONE EXCEPTION.</text>
+</svg>
