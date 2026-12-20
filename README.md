@@ -73,4 +73,8 @@ More in the [FAQ](FAQ.md). Found a hole? Open an issue.
 
 This repository is licensed under [WTFPLNC-1.0](LICENSE).
 
-Thanks to The Shop for [MITNC](https://github.com/the-shop/mitnc) and Sam Hocevar for [WTFPL v2](https://www.wtfpl.net/). This project is independent of both.
+## Inspiration
+
+This project was directly inspired by [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) by The Shop. WTFPLNC is a WTFPL-inspired take on the same idea.
+
+Also thanks to Sam Hocevar for [WTFPL v2](https://www.wtfpl.net/). This project is independent of both.
