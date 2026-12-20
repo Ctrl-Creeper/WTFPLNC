@@ -38,4 +38,8 @@
 
 本仓库采用 [WTFPLNC-1.0](LICENSE)。
 
-感谢 The Shop 的 MITNC 和 Sam Hocevar 的 WTFPL v2。本项目与两者无官方关联。
+## Inspiration / 灵感来源
+
+本项目直接受到 The Shop 的 [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) 启发，尝试用 WTFPL 的风格表达同一个想法。
+
+同时感谢 Sam Hocevar 的 [WTFPL v2](https://www.wtfpl.net/)。本项目与两者无官方关联。
